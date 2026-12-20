@@ -10,7 +10,7 @@ resource "aws_vpc" "name" {
 }
 
 resource "aws_s3_bucket" "demo" {
-  bucket = "gitopefefs-terraform0099-demorgljbjtgirdefeffy"
+  bucket = "oidc-terraform0099-demorgljbjtgirdefeffy"
 }
 
 
