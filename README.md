@@ -99,7 +99,7 @@ Before starting, ensure you have:
 
 ---
 
-## 🔹 4. Step 1: Create AWS OIDC Identity Provider
+## 🔹 Step 1: Create AWS OIDC Identity Provider
 
 Navigate to:
 
@@ -127,7 +127,7 @@ This establishes trust between AWS and GitHub as an identity provider.
 
 ---
 
-## 🔹 5. Step 2: Create AWS IAM Role
+## 🔹 Step 2: Create AWS IAM Role
 
 Navigate to:
 
@@ -151,7 +151,7 @@ For production, create a custom least-privilege IAM policy containing only the p
 
 ---
 
-## 🔹 6. Step 3: Retrieve GitHub Repository IDs
+## 🔹 Step 3: Retrieve GitHub Repository IDs
 
 GitHub introduced immutable subject claims for newly created repositories and repositories that opt into the newer format.
 
@@ -173,7 +173,7 @@ Do not use example IDs. Always retrieve the real values.
 
 ---
 
-## 🔹 7. Step 4: Configure AWS IAM Trust Policy
+## 🔹 Step 4: Configure AWS IAM Trust Policy
 
 Navigate to:
 
@@ -216,7 +216,7 @@ Use the following policy after replacing the two ID placeholders:
 
 ---
 
-## 🔹 8. Step 5: Configure IAM Permissions
+## 🔹 Step 5: Configure IAM Permissions
 
 Trust policy determines who can assume the role.
 
@@ -236,7 +236,7 @@ Follow least-privilege access principles.
 
 ---
 
-## 🔹 9. Step 6: Configure GitHub Repository Secret
+## 🔹 Step 6: Configure GitHub Repository Secret
 
 Navigate to:
 
@@ -264,7 +264,7 @@ Store the complete IAM Role ARN, not just the role name.
 
 ---
 
-## 🔹 10. Step 7: Create GitHub Actions Workflow
+## 🔹 Step 7: Create GitHub Actions Workflow
 
 Create this file:
 
@@ -343,7 +343,7 @@ jobs:
 
 ---
 
-## 🔹 11. Step 8: Push Changes to GitHub
+## 🔹 Step 8: Push Changes to GitHub
 
 Run:
 
@@ -359,7 +359,7 @@ GitHub Actions automatically triggers the Terraform workflow.
 
 ---
 
-## 🔹 12. Step 9: Verify AWS Authentication
+## 🔹 Step 9: Verify AWS Authentication
 
 In GitHub Actions, check the `Verify AWS Identity` step.
 
