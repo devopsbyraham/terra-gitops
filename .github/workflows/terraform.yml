@@ -36,6 +36,8 @@ jobs:
           role-to-assume: ${{ secrets.AWS_OIDC_ROLE }}
           aws-region: us-west-2
 
+      - name: Verify AWS Identity
+        run: aws sts get-caller-identity
   
       # Initialize Terraform
       - name: Terraform Init
